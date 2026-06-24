@@ -1,0 +1,21 @@
+name: C/C++ CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Initialize MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build C Program
+        run: cl.exe /O2 gesture_scroll.c /link user32.lib shell32.lib gdi32.lib
