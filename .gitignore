@@ -75,7 +75,11 @@ Release/
 x64/
 *.vcxproj
 *.filters
+<<<<<<< HEAD
 *.user
 x64/
 *.slnx
 .vs/
+=======
+*.user
+>>>>>>> 6e87aedb6743c795b939cb119610e3238e8937a9

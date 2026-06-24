@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GestureScrollPrototype/GestureScrollPrototype.vcxproj" Id="0ae23a05-0c4f-4a97-abb3-6a35c8fbcd54" />
+</Solution>
